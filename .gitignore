@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/
+Secrets.h
+.env*
+*.mobileprovision
+*.p12
